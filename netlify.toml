@@ -1,3 +1,11 @@
+# Client-side routes such as /about have no file on disk. Rewrite them to
+# the app shell so a refresh keeps the URL and React Router can render it.
+# Existing files (assets, favicons) are still served as themselves.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
 [[headers]]
   for = "/*"
   [headers.values]
