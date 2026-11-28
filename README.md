@@ -1,54 +1,33 @@
-# React + TypeScript + Vite
+# The Hoppy Dog
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Marketing site for [The Hoppy Dog](https://thehoppydog.biz/), an indoor dog park and taproom at 134 Hall Street, Suite H, Concord, NH.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React 19, TypeScript, Vite, React Router, and Tailwind CSS.
 
-## Expanding the ESLint configuration
+## Scripts
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+```bash
+npm install
+npm run dev       # local dev server
+npm run build     # typecheck and production build to dist/
+npm run preview   # serve the production build locally
+npm run lint
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Routes
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+| Path | Page |
+| --- | --- |
+| `/` and `/home` | Home |
+| `/about` | About |
+| `/contact` | Contact form. Built, but not linked from the header or footer. |
 
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
-```
+Unknown paths redirect to `/`.
+
+## Deploy
+
+The public site is hosted on Netlify. `netlify.toml` rewrites client-side routes to `index.html`, so a refresh of `/about` loads the app instead of a 404. That rewrite applies on the next Netlify deploy.
+
+`npm run deploy` publishes `dist/` to GitHub Pages. That host does not use the Netlify rewrite.
