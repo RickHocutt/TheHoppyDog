@@ -1,5 +1,7 @@
 import { Heart, Users, Shield, Award } from 'lucide-react';
-import storyImage from '../assets/dog-park.jpeg';
+import storyImage from '../assets/dog-park.jpg';
+import dogsAndBeer from '../assets/dogs-and-beer.jpg';
+import dogsTreeStand from '../assets/dogs-tree-stand.jpg';
 import SetTitle from './SetTitle';
 
 export function AboutPage() {
@@ -43,6 +45,40 @@ export function AboutPage() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-gray-900/50 to-transparent rounded-lg"></div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Park Photos */}
+      <section className="py-20 bg-gray-900">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold text-white mb-6">Around the Park</h2>
+            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+              Every corner is built for dogs to hang out and humans to unwind.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            <figure>
+              <img
+                src={dogsAndBeer}
+                alt="A Rottweiler and a yellow Labrador sitting on the turf platform while their person enjoys a drink"
+                className="rounded-lg shadow-2xl w-full h-96 object-cover"
+              />
+              <figcaption className="mt-4 text-center text-gray-400">
+                A cold drink and a front-row seat while the dogs settle in
+              </figcaption>
+            </figure>
+            <figure>
+              <img
+                src={dogsTreeStand}
+                alt="A black Labrador and a yellow Labrador sitting on the wooden platform around the indoor tree"
+                className="rounded-lg shadow-2xl w-full h-96 object-cover"
+              />
+              <figcaption className="mt-4 text-center text-gray-400">
+                The indoor tree stand, a favorite hangout
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>
