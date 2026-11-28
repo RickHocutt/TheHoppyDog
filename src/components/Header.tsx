@@ -1,16 +1,21 @@
 import { Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import smallLogo from '../assets/hoppy-dog-logo-sm.jpg';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
+  const { pathname } = useLocation();
+
   const pages = [
     { to: '/home', label: 'Home' },
     { to: '/about', label: 'About Us' }
   ];
+
+  const isPageActive = (to: string) =>
+    to === '/home' ? pathname === '/' || pathname === '/home' : pathname === to;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -22,9 +27,11 @@ export function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const linkClass = (isActive: boolean) =>
-    `px-4 py-2 rounded-lg transition-all duration-200 font-medium cursor-pointer ${
-      isActive ? 'bg-amber-600 text-white shadow-lg' : 'text-gray-300 hover:text-amber-400 hover:bg-gray-800/50'
+  const linkClass = (isActive: boolean, layout: string) =>
+    `${layout} rounded-lg font-medium cursor-pointer transition-colors ${
+      isActive
+        ? 'bg-amber-600 text-white hover:bg-amber-700 hover:text-white'
+        : 'text-gray-300 hover:bg-amber-700 hover:text-white'
     }`;
 
   return (
@@ -47,9 +54,14 @@ export function Header() {
           {/* Desktop Navigation */}
           <nav className="hidden md:flex space-x-8">
             {pages.map((page) => (
-              <NavLink key={page.to} to={page.to} className={({ isActive }) => linkClass(isActive)}>
+              <Link
+                key={page.to}
+                to={page.to}
+                aria-current={isPageActive(page.to) ? 'page' : undefined}
+                className={linkClass(isPageActive(page.to), 'px-4 py-2')}
+              >
                 {page.label}
-              </NavLink>
+              </Link>
             ))}
           </nav>
 
@@ -69,16 +81,15 @@ export function Header() {
           }`}>
             <nav className="flex flex-col space-y-2">
               {pages.map((page) => (
-                <NavLink
+                <Link
                   key={page.to}
                   to={page.to}
+                  aria-current={isPageActive(page.to) ? 'page' : undefined}
                   onClick={() => setIsMenuOpen(false)}
-                  className={({ isActive }) => `px-4 py-3 rounded-lg text-left transition-all duration-200 cursor-pointer ${
-                    isActive ? 'bg-amber-600 text-white' : 'text-gray-300 hover:text-amber-400 hover:bg-gray-800/50'
-                  }`}
+                  className={linkClass(isPageActive(page.to), 'px-4 py-3 text-left')}
                 >
                   {page.label}
-                </NavLink>
+                </Link>
               ))}
             </nav>
           </div>

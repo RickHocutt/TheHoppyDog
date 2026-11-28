@@ -1,3 +1,4 @@
+import { Map } from './Map';
 import SetTitle from './SetTitle';
 
 export function ContactPage() {
@@ -30,6 +31,14 @@ export function ContactPage() {
             <p className="text-4xl text-gray-300 leading-relaxed">
               Coming Soon!
             </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-gray-900 pb-16 pt-4">
+        <div className="container mx-auto px-4">
+          <div className="mx-auto max-w-5xl">
+            <Map />
           </div>
         </div>
       </section>

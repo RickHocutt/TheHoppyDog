@@ -3,6 +3,7 @@ import { Header } from './components/Header';
 import { HomePage } from './components/HomePage';
 import { AboutPage } from './components/AboutPage';
 import { ContactPage } from './components/ContactPage';
+import { PARK_DIRECTIONS_URL } from './components/Map';
 import { ScrollToTop } from './components/ScrollToTop';
 
 export default function App() {
@@ -62,8 +63,15 @@ export default function App() {
                 © 2025 The Hoppy Dog. All rights reserved. | A tail-wagging good time guaranteed! | Proudly serving New Hampshire since 2025
               </p>
               <p className="text-gray-400 text-sm">
-                134 Hall Street, Suite H <br />
-                Concord, NH 03301
+                <a
+                  href={PARK_DIRECTIONS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-amber-400 transition-colors"
+                >
+                  134 Hall Street, Suite H <br />
+                  Concord, NH 03301
+                </a>
               </p>
               <p className="text-amber-400 text-xs mt-2">
                 "Live Free or Die" - and drink wicked good beer with your best friend! 🐕
