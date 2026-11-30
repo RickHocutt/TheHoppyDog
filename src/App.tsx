@@ -28,10 +28,10 @@ export default function App() {
               <div className="w-full mb-8 md:mb-0 md:w-1/2">
                 <div className="flex items-center space-x-2 mb-4">
                   <div className="w-8 h-8 bg-amber-600 rounded-full flex items-center justify-center">
-                    <span className="text-white font-bold text-sm">🐕</span>
+                    <span className="text-white text-sm">🐕</span>
                   </div>
                   <div>
-                    <h3 className="text-white font-bold">The Hoppy Dog</h3>
+                    <h3 className="text-white">The Hoppy Dog</h3>
                     <p className="text-amber-400 text-xs">
                       New Hampshire's Premier Indoor Dog Park &amp; Taproom
                     </p>

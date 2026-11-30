@@ -1,5 +1,5 @@
-import { Map } from './Map';
-import SetTitle from './SetTitle';
+import { Map } from "./Map";
+import SetTitle from "./SetTitle";
 
 export function ContactPage() {
   return (
@@ -16,7 +16,7 @@ export function ContactPage() {
                 className="w-3 h-3 rounded-full bg-amber-400 shadow-lg animate-pulse"
                 style={{
                   animationDelay: `${i * 0.3}s`,
-                  animationDuration: '2.5s'
+                  animationDuration: "2.5s",
                 }}
               />
             ))}
@@ -25,7 +25,7 @@ export function ContactPage() {
 
         <div className="container mx-auto px-4">
           <div className="text-center max-w-4xl mx-auto">
-            <h1 className="text-5xl lg:text-6xl font-bold text-white mb-6">
+            <h1 className="text-5xl lg:text-6xl text-white mb-6">
               Come Visit <span className="text-amber-400">The Hoppy Dog</span>
             </h1>
             <p className="text-4xl text-gray-300 leading-relaxed">
@@ -48,13 +48,17 @@ export function ContactPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-2xl mx-auto">
             <div className="text-center mb-12">
-              <h2 className="text-4xl font-bold text-white mb-6">Drop Us a Line</h2>
+              <h2 className="text-4xl text-white mb-6">Drop Us a Line</h2>
               <p className="text-xl text-gray-300">
                 Questions? We'd love to hear from you!
               </p>
             </div>
 
-            <form className="bg-gray-800 p-8 rounded-lg border border-amber-600/20" netlify-honeypot="bot-field" data-netlify="true">
+            <form
+              className="bg-gray-800 p-8 rounded-lg border border-amber-600/20"
+              netlify-honeypot="bot-field"
+              data-netlify="true"
+            >
               <div className="grid md:grid-cols-2 gap-6 mb-6">
                 <div>
                   <label className="block text-white mb-2">Your Name</label>
@@ -75,7 +79,9 @@ export function ContactPage() {
               </div>
 
               <div className="mb-6">
-                <label className="block text-white mb-2">Your Dog's Name (Optional)</label>
+                <label className="block text-white mb-2">
+                  Your Dog's Name (Optional)
+                </label>
                 <input
                   type="text"
                   className="w-full px-4 py-3 bg-gray-700 border border-gray-600 rounded-lg text-white focus:border-amber-500 focus:outline-none"

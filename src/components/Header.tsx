@@ -74,7 +74,7 @@ export function Header() {
           >
             <img src={smallLogo} alt="" className="w-12 rounded-full" />
             <div className="logo">
-              <p className="text-white text-xl font-bold">The Hoppy Dog</p>
+              <p className="text-white text-xl">The Hoppy Dog</p>
               <p className="text-amber-400 text-xs">
                 Indoor Dog Park & Taproom
               </p>
