@@ -72,9 +72,9 @@ export function Header() {
             to="/"
             className="flex items-center space-x-2 cursor-pointer hover:opacity-80 transition-opacity"
           >
-            <img src={smallLogo} className="w-12 rounded-full" />
-            <div style={{ fontFamily: "'Original Surfer', sans-serif" }}>
-              <h1 className="text-white text-xl font-bold">The Hoppy Dog</h1>
+            <img src={smallLogo} alt="" className="w-12 rounded-full" />
+            <div className="logo">
+              <p className="text-white text-xl font-bold">The Hoppy Dog</p>
               <p className="text-amber-400 text-xs">
                 Indoor Dog Park & Taproom
               </p>
@@ -124,7 +124,10 @@ export function Header() {
               key={page.to}
               to={page.to}
               aria-current={isPageActive(page.to) ? "page" : undefined}
-              className={linkClass(isPageActive(page.to), "px-4 py-3 text-left")}
+              className={linkClass(
+                isPageActive(page.to),
+                "px-4 py-3 text-left",
+              )}
             >
               {page.label}
             </Link>
