@@ -27,7 +27,7 @@ export function HomePage() {
                 className="w-40 h-40 rounded-full block md:mr-6"
               />
               <h1
-                className="text-4xl lg:text-6xl font-bold mb-8 drop-shadow-2xl"
+                className="text-4xl lg:text-6xl mb-8 drop-shadow-2xl"
                 style={{ fontFamily: "'Original Surfer', sans-serif" }}
               >
                 Welcome to{" "}
@@ -72,7 +72,7 @@ export function HomePage() {
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-5xl">
             <div className="mb-10 text-center">
-              <h2 className="mb-4 text-5xl font-bold text-white">
+              <h2 className="mb-4 text-5xl text-white">
                 Come Hang Out With Us!
               </h2>
             </div>
@@ -87,7 +87,7 @@ export function HomePage() {
       >
         <div className="container mx-auto px-4">
           <div className="text-center max-w-4xl mx-auto">
-            <h2 className="text-5xl lg:text-5xl font-bold text-white mb-6">
+            <h2 className="text-5xl lg:text-5xl text-white mb-6">
               About <span className="text-amber-400">The Hoppy Dog</span>
             </h2>
             <p className="text-xl text-gray-300 leading-relaxed">
@@ -104,7 +104,7 @@ export function HomePage() {
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-4xl font-bold text-white mb-8">Our Story</h2>
+              <h2 className="text-4xl text-white mb-8">Our Story</h2>
               <div className="space-y-6 text-gray-300 leading-relaxed">
                 <p>
                   The Hoppy Dog was born from a simple observation: Dog owners
@@ -138,9 +138,7 @@ export function HomePage() {
       <section className="py-20 bg-gray-900">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-white mb-6">
-              Around the Park
-            </h2>
+            <h2 className="text-4xl text-white mb-6">Around the Park</h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
               Every corner is built for dogs to hang out and humans to unwind.
             </p>
@@ -174,7 +172,7 @@ export function HomePage() {
       <section className="py-20 bg-gray-900">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-white mb-6">
+            <h2 className="text-4xl text-white mb-6">
               Our Mission &amp; Values
             </h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
@@ -188,7 +186,7 @@ export function HomePage() {
               <div className="w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Heart className="w-10 h-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4">Community</h3>
+              <h3 className="text-2xl text-white mb-4">Community</h3>
               <p className="text-gray-300 leading-relaxed">
                 Building connections between dogs and their owners through
                 shared experiences and good old-fashioned New England
@@ -200,9 +198,7 @@ export function HomePage() {
               <div className="w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Shield className="w-10 h-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4">
-                Safety First
-              </h3>
+              <h3 className="text-2xl text-white mb-4">Safety First</h3>
               <p className="text-gray-300 leading-relaxed">
                 Maintaining the highest standards of cleanliness, security, and
                 health protocols.
@@ -213,7 +209,7 @@ export function HomePage() {
               <div className="w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Award className="w-10 h-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4">Quality</h3>
+              <h3 className="text-2xl  text-white mb-4">Quality</h3>
               <p className="text-gray-300 leading-relaxed">
                 Offering premium facilities, locally-sourced craft beverages,
                 and service that exceeds expectations.
@@ -224,7 +220,7 @@ export function HomePage() {
               <div className="w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Users className="w-10 h-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4">Inclusion</h3>
+              <h3 className="text-2xl  text-white mb-4">Inclusion</h3>
               <p className="text-gray-300 leading-relaxed">
                 Welcoming dogs of all sizes, breeds, and personalities in a
                 judgment-free environment.
