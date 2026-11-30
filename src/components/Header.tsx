@@ -1,11 +1,12 @@
 import { Menu, X } from "lucide-react";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import smallLogo from "../assets/hoppy-dog-logo-sm.jpg";
 import { Link, useLocation } from "react-router-dom";
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
 
   const { pathname, hash } = useLocation();
 
@@ -31,6 +32,23 @@ export function Header() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  useEffect(() => {
+    setIsMenuOpen(false);
+  }, [pathname, hash]);
+
+  useEffect(() => {
+    if (!isMenuOpen) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      setIsMenuOpen(false);
+      menuButtonRef.current?.focus();
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isMenuOpen]);
 
   const linkClass = (isActive: boolean, layout: string) =>
     `${layout} rounded-lg font-medium cursor-pointer transition-colors ${
@@ -64,7 +82,7 @@ export function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex space-x-8">
+          <nav aria-label="Primary" className="hidden md:flex space-x-8">
             {pages.map((page) => (
               <Link
                 key={page.to}
@@ -77,40 +95,41 @@ export function Header() {
             ))}
           </nav>
 
-          {/* Mobile Menu Button */}
           <button
+            ref={menuButtonRef}
+            type="button"
             className="md:hidden text-white p-2 cursor-pointer"
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-menu"
+            aria-label={isMenuOpen ? "Close menu" : "Open menu"}
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
-            {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            {isMenuOpen ? (
+              <X size={24} aria-hidden="true" />
+            ) : (
+              <Menu size={24} aria-hidden="true" />
+            )}
           </button>
         </div>
 
-        {/* Mobile Navigation */}
-        {isMenuOpen && (
-          <div
-            className={`md:hidden py-4 border-t transition-all duration-200 ${
-              isScrolled ? "border-gray-700/50" : "border-gray-700"
-            }`}
-          >
-            <nav className="flex flex-col space-y-2">
-              {pages.map((page) => (
-                <Link
-                  key={page.to}
-                  to={page.to}
-                  aria-current={isPageActive(page.to) ? "page" : undefined}
-                  onClick={() => setIsMenuOpen(false)}
-                  className={linkClass(
-                    isPageActive(page.to),
-                    "px-4 py-3 text-left",
-                  )}
-                >
-                  {page.label}
-                </Link>
-              ))}
-            </nav>
-          </div>
-        )}
+        <nav
+          id="mobile-menu"
+          aria-label="Primary"
+          className={`md:hidden flex-col space-y-2 py-4 border-t transition-all duration-200 ${
+            isMenuOpen ? "flex" : "hidden"
+          } ${isScrolled ? "border-gray-700/50" : "border-gray-700"}`}
+        >
+          {pages.map((page) => (
+            <Link
+              key={page.to}
+              to={page.to}
+              aria-current={isPageActive(page.to) ? "page" : undefined}
+              className={linkClass(isPageActive(page.to), "px-4 py-3 text-left")}
+            >
+              {page.label}
+            </Link>
+          ))}
+        </nav>
       </div>
     </header>
   );
