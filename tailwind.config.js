@@ -1,11 +1,84 @@
 /** @type {import('tailwindcss').Config} */
+const channel = (token) => `rgb(var(${token}) / <alpha-value>)`;
+
 module.exports = {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
-  ],
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        vintage: {
+          100: channel("--vintage-100"),
+          300: channel("--vintage-300"),
+          500: channel("--vintage-500"),
+          700: channel("--vintage-700"),
+          900: channel("--vintage-900"),
+          DEFAULT: channel("--vintage-500"),
+          hover: channel("--vintage-700"),
+          active: channel("--vintage-900"),
+          light: channel("--vintage-300"),
+          "on-dark": channel("--vintage-100"),
+        },
+        earthy: {
+          100: channel("--earthy-100"),
+          300: channel("--earthy-300"),
+          500: channel("--earthy-500"),
+          700: channel("--earthy-700"),
+          900: channel("--earthy-900"),
+          DEFAULT: channel("--earthy-500"),
+          hover: channel("--earthy-700"),
+          active: channel("--earthy-900"),
+          light: channel("--earthy-300"),
+          "on-dark": channel("--earthy-100"),
+        },
+        hoppy: {
+          100: channel("--hoppy-100"),
+          300: channel("--hoppy-300"),
+          500: channel("--hoppy-500"),
+          700: channel("--hoppy-700"),
+          900: channel("--hoppy-900"),
+          DEFAULT: channel("--hoppy-500"),
+          hover: channel("--hoppy-700"),
+          active: channel("--hoppy-900"),
+          light: channel("--hoppy-300"),
+          "on-dark": channel("--hoppy-100"),
+        },
+        ale: {
+          50: channel("--ale-50"),
+          100: channel("--ale-100"),
+          300: channel("--ale-300"),
+          500: channel("--ale-500"),
+          700: channel("--ale-700"),
+          900: channel("--ale-900"),
+          DEFAULT: channel("--ale-500"),
+          hover: channel("--ale-700"),
+          active: channel("--ale-900"),
+          light: channel("--ale-300"),
+          "on-dark": channel("--ale-100"),
+        },
+        foam: {
+          light: channel("--foam-light"),
+          dark: channel("--foam-dark"),
+          DEFAULT: channel("--foam-light"),
+        },
+        neutral: {
+          100: channel("--neutral-100"),
+          200: channel("--neutral-200"),
+          300: channel("--neutral-300"),
+          400: channel("--neutral-400"),
+          500: channel("--neutral-500"),
+          600: channel("--neutral-600"),
+          700: channel("--neutral-700"),
+          800: channel("--neutral-800"),
+          900: channel("--neutral-900"),
+          1000: channel("--neutral-1000"),
+        },
+      },
+      fontFamily: {
+        sans: ["Barlow", "sans-serif"],
+        display: ['"Original Surfer"', "serif"],
+        accent: ['"Barlow Condensed"', "sans-serif"],
+      },
+    },
   },
   plugins: [],
-}
+};
