@@ -13,7 +13,7 @@ interface MapProps {
 export function Map({ className = '' }: MapProps) {
   return (
     <div className={className}>
-      <div className="overflow-hidden rounded-lg border border-earthy-100 bg-foam-dark shadow-2xl">
+      <div className="overflow-hidden rounded-lg border border-charcoal-300 bg-charcoal-500 shadow-2xl">
         <iframe
           title="Map showing The Hoppy Dog at 134 Hall Street, Suite H, Concord, New Hampshire"
           src={MAP_EMBED_URL}

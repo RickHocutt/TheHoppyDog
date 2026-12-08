@@ -33,15 +33,27 @@
 
   /* Hoppy Green — supporting (links, icons, secondary actions) */
   --color-hoppy-100: #ddeebb;
-  --color-hoppy-300: #778844;
-  --color-hoppy-500: #556633;
-  --color-hoppy-700: #445522;
+  --color-hoppy-300: #88aa44;
+  --color-hoppy-500: #557733;
+  --color-hoppy-700: #446622;
   --color-hoppy-900: #334411;
   --hoppy-100: 221 238 187;
-  --hoppy-300: 119 136 68;
-  --hoppy-500: 85 102 51;
-  --hoppy-700: 68 85 34;
+  --hoppy-300: 136 170 68;
+  --hoppy-500: 85 119 51;
+  --hoppy-700: 68 102 34;
   --hoppy-900: 51 68 17;
+
+  /* Taproom Charcoal — After Hours surfaces */
+  --color-charcoal-100: #ddddee;
+  --color-charcoal-300: #778899;
+  --color-charcoal-500: #223344;
+  --color-charcoal-700: #112233;
+  --color-charcoal-900: #111122;
+  --charcoal-100: 221 221 238;
+  --charcoal-300: 119 136 153;
+  --charcoal-500: 34 51 68;
+  --charcoal-700: 17 34 51;
+  --charcoal-900: 17 17 34;
 
   /* Amber Ale — action and emphasis. 50 is Light Foam. */
   --color-ale-50: #fff8f0;
@@ -109,23 +121,17 @@
   --interactive-ale-light: var(--color-ale-300);
   --interactive-ale-on-dark: var(--color-ale-100);
 
-  /* Light Foam and Dark Foam foregrounds */
-  --theme-accent: var(--color-ale-900);
-  --theme-heading: var(--color-earthy-500);
-  --theme-body: var(--color-neutral-800);
-  --theme-link: var(--color-hoppy-500);
+  /* After Hours — Taproom Charcoal 700 */
+  --theme-accent: var(--color-ale-300);
+  --theme-heading: var(--color-ale-50);
+  --theme-body: var(--color-neutral-200);
+  --theme-link: var(--color-ale-300);
 
-  /* Fine Wine foregrounds */
-  --theme-wine-accent: var(--color-ale-300);
-  --theme-wine-heading: var(--color-ale-50);
-  --theme-wine-body: var(--color-neutral-100);
-  --theme-wine-link: var(--color-ale-100);
-
-  --structural: var(--color-vintage-500);
+  --structural: var(--color-charcoal-700);
   --action: var(--color-ale-500);
   --support: var(--color-hoppy-500);
-  --surface: var(--color-foam-light);
-  --surface-raised: var(--color-foam-dark);
+  --surface: var(--color-charcoal-700);
+  --surface-raised: var(--color-charcoal-500);
   --ink: var(--theme-body);
   --ink-strong: var(--theme-heading);
 }
@@ -133,13 +139,13 @@
 @layer base {
   html {
     font-size: 20px;
-    color-scheme: light;
+    color-scheme: dark;
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
   }
 
   body {
-    @apply bg-foam font-sans text-neutral-800 antialiased;
+    @apply bg-charcoal-700 font-sans text-neutral-200 antialiased;
     margin: 0;
     min-width: 320px;
     min-height: 100vh;
@@ -204,7 +210,7 @@
 
   ::selection {
     background-color: var(--color-ale-300);
-    color: var(--ink-strong);
+    color: var(--color-charcoal-900);
   }
 }
 
@@ -212,12 +218,12 @@
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-lg bg-ale px-6 py-3 font-semibold text-earthy-900 no-underline transition-colors;
     @apply hover:bg-ale-hover active:bg-ale-active active:text-foam-light;
-    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-earthy-900;
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ale-300;
   }
 
   .field {
-    @apply w-full rounded-lg border border-earthy-100 bg-foam px-4 py-3 text-neutral-800 transition-colors;
-    @apply placeholder:text-neutral-600;
-    @apply focus:border-ale focus:outline-none focus:ring-2 focus:ring-ale-light;
+    @apply w-full rounded-lg border border-charcoal-300 bg-charcoal-500 px-4 py-3 text-ale-50 transition-colors;
+    @apply placeholder:text-neutral-400;
+    @apply focus:border-ale-300 focus:outline-none focus:ring-2 focus:ring-ale-300;
   }
 }

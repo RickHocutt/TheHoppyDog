@@ -6,6 +6,18 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        charcoal: {
+          100: channel("--charcoal-100"),
+          300: channel("--charcoal-300"),
+          500: channel("--charcoal-500"),
+          700: channel("--charcoal-700"),
+          900: channel("--charcoal-900"),
+          DEFAULT: channel("--charcoal-700"),
+          hover: channel("--charcoal-900"),
+          active: channel("--charcoal-900"),
+          light: channel("--charcoal-500"),
+          "on-dark": channel("--charcoal-100"),
+        },
         vintage: {
           100: channel("--vintage-100"),
           300: channel("--vintage-300"),

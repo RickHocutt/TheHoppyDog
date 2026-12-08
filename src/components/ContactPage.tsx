@@ -3,10 +3,10 @@ import SetTitle from "./SetTitle";
 
 export function ContactPage() {
   return (
-    <div className="min-h-screen bg-foam">
+    <div className="min-h-screen bg-charcoal-700">
       <SetTitle title="Contact" />
       {/* Hero Section */}
-      <section className="relative bg-foam-dark py-20">
+      <section className="relative bg-charcoal-500 py-20">
         {/* String Lights Effect */}
         <div className="absolute top-0 left-0 h-2 w-full">
           <div className="flex h-full items-center justify-between px-4">
@@ -26,14 +26,14 @@ export function ContactPage() {
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-4xl text-center">
             <h1 className="mb-6 text-5xl lg:text-6xl">
-              Come Visit <span className="text-ale-900">The Hoppy Dog</span>
+              Come Visit <span className="text-ale-300">The Hoppy Dog</span>
             </h1>
-            <p className="text-4xl leading-relaxed text-earthy">Coming Soon!</p>
+            <p className="text-4xl leading-relaxed text-ale-50">Coming Soon!</p>
           </div>
         </div>
       </section>
 
-      <section className="bg-foam pb-16 pt-4">
+      <section className="bg-charcoal-700 pb-16 pt-4">
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-5xl">
             <Map />
@@ -42,7 +42,7 @@ export function ContactPage() {
       </section>
 
       {/* Contact Form */}
-      <section className="bg-foam pb-20">
+      <section className="bg-charcoal-700 pb-20">
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-2xl">
             <div className="mb-12 text-center">
@@ -51,7 +51,7 @@ export function ContactPage() {
             </div>
 
             <form
-              className="rounded-lg border border-earthy-100 bg-foam-dark p-8"
+              className="rounded-lg border border-charcoal-300 bg-charcoal-500 p-8"
               netlify-honeypot="bot-field"
               data-netlify="true"
             >

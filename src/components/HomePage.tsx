@@ -9,7 +9,7 @@ import SetTitle from "./SetTitle";
 
 export function HomePage() {
   return (
-    <div className="bg-foam">
+    <div className="bg-charcoal-700">
       <SetTitle title="Home" />
       {/* Hero Section */}
       <section className="grid w-full">
@@ -19,15 +19,15 @@ export function HomePage() {
           className="col-start-1 row-start-1 block w-full h-auto self-start"
         />
 
-        <div className="col-start-1 row-start-1 z-10 mt-10 w-full max-w-5xl justify-self-center self-start px-4 text-center text-foam-light">
-          <div className="my-8 rounded-2xl bg-black/40 backdrop-blur-sm border border-white/30 p-8">
+        <div className="col-start-1 row-start-1 z-10 mt-10 w-full max-w-5xl justify-self-center self-start px-4 text-center text-ale-50">
+          <div className="my-8 rounded-2xl border border-ale-300/30 bg-charcoal-700/80 p-8 backdrop-blur-sm">
             <div className="flex flex-col items-center justify-center md:mb-4 md:flex-row">
               <img
                 src={mainLogo}
                 alt=""
                 className="block h-40 w-40 rounded-full md:mr-6"
               />
-              <h1 className="mb-8 text-4xl text-foam-light drop-shadow-2xl lg:text-6xl">
+              <h1 className="mb-8 text-4xl text-ale-50 drop-shadow-2xl lg:text-6xl">
                 Welcome to{" "}
                 <span className="text-ale-300">
                   {" "}
@@ -66,7 +66,7 @@ export function HomePage() {
         </div>
       </section>
 
-      <section id="map" className="bg-foam py-20">
+      <section id="map" className="bg-charcoal-700 py-20">
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-5xl">
             <div className="mb-10 text-center">
@@ -77,11 +77,11 @@ export function HomePage() {
         </div>
       </section>
 
-      <section id="about" className="relative bg-foam-dark py-20">
+      <section id="about" className="relative bg-charcoal-500 py-20">
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-4xl text-center">
             <h2 className="mb-6 text-5xl">
-              About <span className="text-ale-900">The Hoppy Dog</span>
+              About <span className="text-ale-300">The Hoppy Dog</span>
             </h2>
             <p className="text-xl leading-relaxed">
               Born and raised in the Granite State, we're more than just a dog
@@ -93,7 +93,7 @@ export function HomePage() {
       </section>
 
       {/* Our Story Section */}
-      <section className="bg-foam py-20">
+      <section className="bg-charcoal-700 py-20">
         <div className="container mx-auto px-4">
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div>
@@ -121,14 +121,14 @@ export function HomePage() {
                 alt="Customers enjoying drinks with their dog at The Hoppy Dog"
                 className="rounded-lg shadow-2xl w-full h-96 object-cover"
               />
-              <div className="absolute inset-0 rounded-lg bg-gradient-to-t from-vintage/60 to-transparent"></div>
+              <div className="absolute inset-0 rounded-lg bg-gradient-to-t from-charcoal-900/70 to-transparent"></div>
             </div>
           </div>
         </div>
       </section>
 
       {/* Park Photos */}
-      <section className="bg-foam-dark py-20">
+      <section className="bg-charcoal-500 py-20">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
             <h2 className="mb-6 text-4xl">Around the Park</h2>
@@ -143,7 +143,7 @@ export function HomePage() {
                 alt="A Rottweiler and a yellow Labrador sitting on the turf platform while their person enjoys a drink"
                 className="rounded-lg shadow-2xl w-full h-96 object-cover"
               />
-              <figcaption className="mt-4 text-center text-neutral-700">
+              <figcaption className="mt-4 text-center text-neutral-300">
                 A cold drink and a front-row seat while the dogs settle in
               </figcaption>
             </figure>
@@ -153,7 +153,7 @@ export function HomePage() {
                 alt="A black Labrador and a yellow Labrador sitting on the wooden platform around the indoor tree"
                 className="rounded-lg shadow-2xl w-full h-96 object-cover"
               />
-              <figcaption className="mt-4 text-center text-neutral-700">
+              <figcaption className="mt-4 text-center text-neutral-300">
                 The indoor tree stand, a favorite hangout
               </figcaption>
             </figure>
@@ -162,7 +162,7 @@ export function HomePage() {
       </section>
 
       {/* Mission & Values */}
-      <section className="bg-foam py-20">
+      <section className="bg-charcoal-700 py-20">
         <div className="container mx-auto px-4">
           <div className="mb-16 text-center">
             <h2 className="mb-6 text-4xl">Our Mission &amp; Values</h2>
@@ -174,8 +174,8 @@ export function HomePage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-hoppy">
-                <Heart className="h-10 w-10 text-foam-light" />
+              <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-amber-500">
+                <Heart className="h-10 w-10 text-ale-50" />
               </div>
               <h3 className="mb-4 text-2xl">Community</h3>
               <p className="leading-relaxed">
@@ -186,8 +186,8 @@ export function HomePage() {
             </div>
 
             <div className="text-center">
-              <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-hoppy">
-                <Shield className="h-10 w-10 text-foam-light" />
+              <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-amber-500">
+                <Shield className="h-10 w-10 text-ale-50" />
               </div>
               <h3 className="mb-4 text-2xl">Safety First</h3>
               <p className="leading-relaxed">
@@ -197,8 +197,8 @@ export function HomePage() {
             </div>
 
             <div className="text-center">
-              <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-hoppy">
-                <Award className="h-10 w-10 text-foam-light" />
+              <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-amber-500">
+                <Award className="h-10 w-10 text-ale-50" />
               </div>
               <h3 className="mb-4 text-2xl">Quality</h3>
               <p className="leading-relaxed">
@@ -208,8 +208,8 @@ export function HomePage() {
             </div>
 
             <div className="text-center">
-              <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-hoppy">
-                <Users className="h-10 w-10 text-foam-light" />
+              <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full bg-amber-500">
+                <Users className="h-10 w-10 text-ale-50" />
               </div>
               <h3 className="mb-4 text-2xl">Inclusion</h3>
               <p className="leading-relaxed">

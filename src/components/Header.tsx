@@ -54,15 +54,15 @@ export function Header() {
     `${layout} rounded-lg font-medium cursor-pointer transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ale-300 ${
       isActive
         ? "bg-ale text-earthy-900 hover:bg-ale-hover"
-        : "text-ale-100 hover:bg-vintage-light hover:text-ale-50"
+        : "text-ale-300 hover:bg-charcoal-500 hover:text-ale-50"
     }`;
 
   return (
     <header
       className={`sticky top-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-vintage/80 backdrop-blur-md border-b border-ale/25"
-          : "bg-vintage border-b border-ale/40"
+          ? "bg-charcoal-700/80 backdrop-blur-md border-b border-ale-300/25"
+          : "bg-charcoal-700 border-b border-ale-300/40"
       }`}
     >
       <div className="container mx-auto px-4">
@@ -74,7 +74,7 @@ export function Header() {
           >
             <img src={logo} alt="" className="h-14 w-14 rounded-full" />
             <div className="logo">
-              <p className="font-display text-xl text-foam-light">The Hoppy Dog</p>
+              <p className="font-display text-xl text-ale-50">The Hoppy Dog</p>
               <p className="font-accent text-xs tracking-wider text-ale-300">
                 Indoor Dog Park & Taproom
               </p>
@@ -98,7 +98,7 @@ export function Header() {
           <button
             ref={menuButtonRef}
             type="button"
-            className="md:hidden cursor-pointer rounded-lg p-2 text-foam-light transition-colors hover:bg-vintage-light hover:text-ale-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ale-300"
+            className="md:hidden cursor-pointer rounded-lg p-2 text-ale-50 transition-colors hover:bg-charcoal-500 hover:text-ale-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ale-300"
             aria-expanded={isMenuOpen}
             aria-controls="mobile-menu"
             aria-label={isMenuOpen ? "Close menu" : "Open menu"}
@@ -117,7 +117,7 @@ export function Header() {
           aria-label="Primary"
           className={`md:hidden flex-col space-y-2 py-4 border-t transition-all duration-200 ${
             isMenuOpen ? "flex" : "hidden"
-          } ${isScrolled ? "border-vintage-700/50" : "border-vintage-700"}`}
+          } ${isScrolled ? "border-charcoal-500/50" : "border-charcoal-500"}`}
         >
           {pages.map((page) => (
             <Link
